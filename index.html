@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Aplikime për Gjimnaze në Tiranë</title>
+
+<style>
+:root {
+  --bg-color: #f4f6f8;
+  --text-color: #222;
+  --header-color: #1a2a6c;
+  --nav-color: #2c3e50;
+  --btn-color: #1a2a6c;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.5s;
+  overflow-x: hidden;
+}
+
+header {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  animation: fadeIn 2s ease-in;
+  border-bottom: 3px solid rgba(26,42,108,0.7);
+}
+
+nav {
+  background: var(--nav-color);
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover { color: yellow; }
+
+.container { width: 85%; margin: auto; padding: 20px; }
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  padding: 20px;
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease-in;
+}
+
+h2 { text-align: center; margin-bottom: 15px; }
+
+/* Nxenesit Slider */
+.students {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.students div {
+  min-width: 150px;
+  text-align: center;
+  flex: none;
+}
+
+.students img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border:2px solid #1a2a6c;
+  transition: transform 0.3s;
+}
+
+.students img:hover { transform: scale(1.1); }
+
+/* Formular */
+form input, form textarea { width: 100%; padding: 10px; margin:5px 0 10px 0; }
+
+button {
+  background: var(--btn-color);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius:5px;
+}
+
+button:hover { background: #0f1d4a; }
+
+footer {
+  background: var(--nav-color);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+#darkModeBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeInUp { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Aplikime për Gjimnaze në Tiranë</h1>
+<p>Profesional, interaktiv dhe modern</p>
+</header>
+
+<nav>
+<a href="#shkollat">Shkollat</a>
+<a href="#students">Nxënësit</a>
+<a href="#kontakt">Kontakt</a>
+<a href="#map">Harta</a>
+</nav>
+
+<div class="container">
+
+<!-- Shkollat – pa foto -->
+<div class="card" id="shkollat">
+<h2>Disa nga shkollat në Tiranë</h2>
+<table>
+<tr><th>Shkolla</th><th>Lloji</th><th>Qyteti</th></tr>
+<tr><td>Sami Frashëri</td><td>Publike</td><td>Tiranë</td></tr>
+<tr><td>Ismail Qemali</td><td>Publike</td><td>Tiranë</td></tr>
+<tr><td>Qemal Stafa</td><td>Publike</td><td>Tiranë</td></tr>
+<tr><td>Aleks Buda</td><td>Publike</td><td>Tiranë</td></tr>
+<tr><td>Turgut Özal</td><td>Private</td><td>Tiranë</td></tr>
+</table>
+</div>
+
+<!-- Nxenesit -->
+<div class="card" id="students">
+<h2>Nxënësit e klasës</h2>
+<div class="students">
+<div>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Kejdi Totraku">
+  <p>Kejdi Totraku</p>
+</div>
+<div><img src="https://randomuser.me/api/portraits/women/11.jpg" alt="Kesjana Xhangolli"><p>Kesjana Xhangolli</p></div>
+<div><img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Keona Xhurxhi"><p>Keona Xhurxhi</p></div>
+<div><img src="https://randomuser.me/api/portraits/women/13.jpg" alt="Melisa Kociaj"><p>Melisa Kociaj</p></div>
+<div><img src="https://randomuser.me/api/portraits/men/14.jpg" alt="Melsi Elezaj"><p>Melsi Elezaj</p></div>
+<div><img src="https://randomuser.me/api/portraits/men/15.jpg" alt="Rigers Manreka"><p>Rigers Manreka</p></div>
+</div>
+</div>
+
+<!-- Harta -->
+<div class="card" id="map">
+<h2>Harta e Tiranës</h2>
+<iframe src="https://maps.google.com/maps?q=Tirana&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300"></iframe>
+</div>
+
+<!-- Formular -->
+<div class="card" id="kontakt">
+<h2>Pse doni të futeni në këtë shkollë?</h2>
+<form>
+<label>Emri</label>
+<input type="text" placeholder="Shkruaj emrin">
+<label>Email</label>
+<input type="email" placeholder="Shkruaj email">
+<label>Mesazhi</label>
+<textarea rows="4" placeholder="Shkruaj arsyen pse doni të futeni"></textarea>
+<button>Dërgo</button>
+</form>
+</div>
+
+</div>
+
+<footer>
+<p>©️ 2026 Aplikime për Gjimnaze në Tiranë | Projekt Web Profesional</p>
+</footer>
+
+<button id="darkModeBtn">Ndrysho Ngjyrat</button>
+
+<script>
+// Dark/Color Mode toggle
+const darkBtn = document.getElementById('darkModeBtn');
+let colorIndex = 0;
+const colors = [
+  {bg:'#f4f6f8', text:'#222', header:'#1a2a6c', nav:'#2c3e50', btn:'#1a2a6c'},
+  {bg:'#111', text:'#ffeb3b', header:'#4a148c', nav:'#311b92', btn:'#ffeb3b'},
+  {bg:'#e0f7fa', text:'#01579b', header:'#0288d1', nav:'#0277bd', btn:'#0288d1'},
+  {bg:'#fffde7', text:'#f57f17', header:'#fbc02d', nav:'#f9a825', btn:'#fbc02d'}
+];
+darkBtn.addEventListener('click', ()=>{
+  colorIndex = (colorIndex+1)%colors.length;
+  document.body.style.background = colors[colorIndex].bg;
+  document.body.style.color = colors[colorIndex].text;
+  document.querySelector('header').style.background = colors[colorIndex].header;
+  document.querySelector('nav').style.background = colors[colorIndex].nav;
+  const buttons = document.querySelectorAll('button');
+  buttons.forEach(b=>b.style.background = colors[colorIndex].btn);
+});
+</script>
+</body>
+</html>
